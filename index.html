@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>HICC Funding Portal  | Portail de financement de LICC</title>
+
+    <style>
+        :root {
+            --red: #af3c43;
+            --dark: #26374a;
+            --grey: #555;
+            --light: #f5f6f7;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            font-family: Arial, Helvetica, sans-serif;
+            color: #333;
+            background: #fff;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .container {
+            padding: 15px;
+            width: 90%;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        header {
+            padding: 28px 0;
+            border-bottom: 3px solid #38414d;
+        }
+
+        main {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            padding: 65px 0;
+        }
+
+        .content {
+            width: 100%;
+        }
+
+        .red-bar {
+            width: 75px;
+            height: 6px;
+            background: var(--red);
+            margin-bottom: 35px;
+        }
+
+        .columns {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 65px;
+        }
+
+        h1 {
+            font-size: clamp(28px, 3vw, 40px);
+            color: var(--dark);
+            margin: 0 0 24px;
+            line-height: 1.2;
+        }
+
+        h2 {
+            font-size: clamp(24px, 3vw, 36px);
+            color: var(--dark);
+            margin: 0 0 24px;
+            line-height: 1.2;
+        }
+
+        p {
+            font-size: 18px;
+            line-height: 1.7;
+            color: var(--grey);
+            margin: 0 0 18px;
+        }
+
+        .notice {
+            margin-top: 50px;
+            padding: 22px 26px;
+            background: var(--light);
+            border-left: 4px solid var(--red);
+            font-size: 15px;
+            line-height: 1.6;
+        }
+
+        footer {
+            border-top: 1px solid #ddd;
+            padding: 25px 0;
+            font-size: 14px;
+            color: #555;
+        }
+
+        .footer-inner {
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+        }
+
+        @media (max-width: 700px) {
+            .columns {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            .department {
+                gap: 12px;
+                font-size: 11px;
+            }
+
+            .flag {
+                flex-shrink: 0;
+            }
+
+            main {
+                padding: 50px 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <div class="signature">
+                <img src="https://www.canada.ca/etc/designs/canada/wet-boew/assets/sig-blk-en.svg" alt="Government of Canada" width="360px">
+            </div>
+        </div>
+    </header>
+    <main>
+        <div class="container content">
+
+            <div class="columns">
+
+                <section lang="en">
+
+                    <h1>Housing, Infrastructure and Communities Canada</h1>
+
+                    <div class="red-bar"></div>
+
+                    <h2>Scheduled maintenance</h2>
+
+                    <p>
+                        The HICC funding portal will be temporarily unavailable for maintenance from <b>November 23 to
+                        November 30, 2026</b>. You will not be able to access the portal during this period.
+                    </p>
+                    <p>We apologize for any inconvenience and thank you for your understanding.</p>
+                </section>
+
+                <section lang="fr">
+
+                    <h1>Logement, Infrastructures et Collectivités Canada</h1>
+
+                    <div class="red-bar"></div>
+
+                    <h2>Maintenance prévue</h2>
+
+                    <p>
+                        Le portail de financement de LICC sera temporairement inaccessible pour des travaux de maintenance, du <b>23 au 30 novembre 2026</b>. Vous ne pourrez pas accéder au portail pendant cette période.
+                    </p>
+
+                    <p>
+                        Nous nous excusons des inconvénients que cela pourrait occasionner et vous remercions de votre compréhension.
+                    </p>
+                </section>
+
+            </div>
+
+        </div>
+    </main>
+
+</body>
+
+</html>
