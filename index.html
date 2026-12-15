@@ -31,7 +31,7 @@
 
         .container {
             padding: 15px;
-            width: 100%;
+            width: 90%;
             max-width: 1100px;
             margin: 0 auto;
         }
@@ -61,8 +61,8 @@
 
         .columns {
             display: grid;
-            grid-template-columns: repeat(2, minmax(0, 1fr));
-            gap: 35px;
+            grid-template-columns: 1fr 1fr;
+            gap: 65px;
         }
 
         h1 {
@@ -108,16 +108,10 @@
             align-items: center;
         }
 
-        html, body { width: 100%; min-width: 0; overflow-x: hidden; }
-
-        .signature { max-width: 100%; }
-        .gc-signature-img { display: block; width: 360px; max-width: 100%; height: auto; }
-        .columns > section { min-width: 0; overflow-wrap: break-word; }
-
         @media (max-width: 700px) {
             .columns {
                 grid-template-columns: 1fr;
-                gap: 30px;
+                gap: 40px;
             }
 
             .department {
@@ -129,21 +123,9 @@
                 flex-shrink: 0;
             }
 
-            main { padding: 25px 0; align-items: flex-start; }
-            header { padding: 12px 0; }
-            h1 { font-size: 25px; }
-            h2 { font-size: 22px; }
-            p { font-size: 16px; line-height: 1.5; }
-            .red-bar { margin-bottom: 18px; }
-            .container { padding: 10px 15px; }
-            .gc-signature-img { width: 300px; }
-        }
-
-        @media (max-width: 480px) {
-            .gc-signature-img { width: 100%; max-width: 290px; }
-            .columns { gap: 24px; }
-            h1 { font-size: 22px; }
-            h2 { font-size: 20px; }
+            main {
+                padding: 50px 0;
+            }
         }
     </style>
 </head>
@@ -152,7 +134,7 @@
     <header>
         <div class="container">
             <div class="signature">
-                <img src="https://www.canada.ca/etc/designs/canada/wet-boew/assets/sig-blk-en.svg" alt="Government of Canada / Gouvernement du Canada" class="gc-signature-img">
+                <img src="https://www.canada.ca/etc/designs/canada/wet-boew/assets/sig-blk-en.svg" alt="Government of Canada" width="360px">
             </div>
         </div>
     </header>
@@ -170,8 +152,7 @@
                     <h2>Scheduled maintenance</h2>
 
                     <p>
-                        The HICC funding portal will be temporarily unavailable for maintenance from <b>November 23 to
-                        November 30, 2026</b>. You will not be able to access the portal during this period.
+                        The HICC funding portal will be temporarily unavailable for maintenance. You will not be able to access the portal during this period.
                     </p>
                     <p>We apologize for any inconvenience and thank you for your understanding.</p>
                 </section>
@@ -185,7 +166,7 @@
                     <h2>Maintenance prévue</h2>
 
                     <p>
-                        Le portail de financement de LICC sera temporairement inaccessible pour des travaux de maintenance, du <b>23 au 30 novembre 2026</b>. Vous ne pourrez pas accéder au portail pendant cette période.
+                        Le portail de financement de LICC sera temporairement inaccessible pour des travaux de maintenance. Vous ne pourrez pas accéder au portail pendant cette période.
                     </p>
 
                     <p>
